@@ -31,5 +31,8 @@
     "@stylistic/eslint-plugin": "^5.10.0",
     "eslint": "^10.3.0",
     "globals": "^17.6.0"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
   }
 }
